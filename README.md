@@ -1,5 +1,4 @@
-# Kelompok1-tubes-PCD-A
-Tugas Besar Pengolahan Citra Digital Kelompok 1, Kelas A
+
 # Kelompok1-tubes-PCD-A
 Tugas Besar Pengolahan Citra Digital Kelompok 1, Kelas A
 # Tugas Besar PCD Kelompok 1: Perubahan Lahan di KIPP IKN, Sepaku (Sentinel-2, Juni 2022–2026)
