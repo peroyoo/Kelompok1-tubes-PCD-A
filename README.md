@@ -1,5 +1,7 @@
 # Kelompok1-tubes-PCD-A
 Tugas Besar Pengolahan Citra Digital Kelompok 1, Kelas A
+# Kelompok1-tubes-PCD-A
+Tugas Besar Pengolahan Citra Digital Kelompok 1, Kelas A
 # Tugas Besar PCD Kelompok 1: Perubahan Lahan di KIPP IKN, Sepaku (Sentinel-2, Juni 2022–2026)
 
 Mata kuliah Pengolahan Citra Digital (IF2514505) Kelas A, Informatika ITK, Gasal 2026/2027. Tema 07: Pembangunan IKN, Penajam Paser Utara.
@@ -12,7 +14,7 @@ Anggota: Abiem Akmal Fadhil (11231002, ketua), Dylan Sukma Yudha (11241027), Sya
 
 | Berkas | Fungsi |
 |---|---|
-| `Tubes_PCD_Kelompok1.ipynb` | Notebook utama Tahap 1–7 dengan citra asli dan ground truth 180 titik yang sudah diproyeksikan ke citra asli. |
+| `Tubes_PCD_Kelompok1_FINAL.ipynb` | Notebook utama Tahap 1–7 dengan citra asli dan ground truth 180 titik yang sudah diproyeksikan ke citra asli. |
 | `unduh_sentinel2_2022_2026.py` | Mengunduh dan membuat komposit median Sentinel-2 L2A bulan Juni 2022–2026 dari Microsoft Planetary Computer. |
 | `tampilkan_rgb_2022_2026.py` | Menampilkan komposit warna asli kelima tahun berdampingan beserta celah awan. |
 | `aoi_kipp_ikn.geojson` | Batas AOI: 116,66°–116,77° BT, 0,90°–1,01° LS (±12,2 × 12,2 km, 148,84 km²). |
@@ -32,7 +34,7 @@ Berkas `.tif` tidak disimpan di folder ini karena ukurannya besar. Jalankan sel 
 
 ## Cara menjalankan (Google Colab)
 
-1. Buka `Tubes_PCD_Kelompok1.ipynb` di Colab.
+1. Buka `Tubes_PCD_Kelompok1_FINAL.ipynb` di Colab.
 2. Unggah `aoi_kipp_ikn.geojson` dan `ground_truth_kipp_ikn_2026.csv` ke `/content` (atau ke Google Drive, lalu isi `DATA_DIR` di sel pertama, mis. `/content/drive/MyDrive/Tubes_PCD_Kelompok1/`).
 3. Jalankan semua sel berurutan. Sel Tahap 1 Bagian A mengunduh citra (beberapa menit per tahun) dan dilewati otomatis bila kelima `.tif` sudah ada. Simpan `.tif` ke Drive agar tidak perlu mengunduh ulang.
 4. Pustaka yang dipakai dipasang di sel pertama: `rasterio`, `scikit-image`, `opencv-python-headless`, `geopandas`, `scikit-learn`, `pystac-client`, `planetary-computer`.
