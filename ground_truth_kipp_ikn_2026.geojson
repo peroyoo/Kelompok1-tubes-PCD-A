@@ -1,0 +1,3792 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ground_Truth_KIPP_IKN_2026_180pts",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 1,
+        "row": 101,
+        "col": 301,
+        "lon": 116.715183,
+        "lat": -0.918517,
+        "x_utm_50s": 465210.0,
+        "y_utm_50s": 9893390.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715183,
+          -0.918517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 2,
+        "row": 51,
+        "col": 124,
+        "lon": 116.682733,
+        "lat": -0.90935,
+        "x_utm_50s": 463440.0,
+        "y_utm_50s": 9893890.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.682733,
+          -0.90935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 3,
+        "row": 106,
+        "col": 452,
+        "lon": 116.742867,
+        "lat": -0.919433,
+        "x_utm_50s": 466720.0,
+        "y_utm_50s": 9893340.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.742867,
+          -0.919433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 4,
+        "row": 24,
+        "col": 243,
+        "lon": 116.70455,
+        "lat": -0.9044,
+        "x_utm_50s": 464630.0,
+        "y_utm_50s": 9894160.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.70455,
+          -0.9044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 5,
+        "row": 49,
+        "col": 223,
+        "lon": 116.700883,
+        "lat": -0.908983,
+        "x_utm_50s": 464430.0,
+        "y_utm_50s": 9893910.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.700883,
+          -0.908983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 6,
+        "row": 543,
+        "col": 245,
+        "lon": 116.704917,
+        "lat": -0.99955,
+        "x_utm_50s": 464650.0,
+        "y_utm_50s": 9888970.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.704917,
+          -0.99955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 7,
+        "row": 535,
+        "col": 26,
+        "lon": 116.664767,
+        "lat": -0.998083,
+        "x_utm_50s": 462460.0,
+        "y_utm_50s": 9889050.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.664767,
+          -0.998083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 8,
+        "row": 117,
+        "col": 452,
+        "lon": 116.742867,
+        "lat": -0.92145,
+        "x_utm_50s": 466720.0,
+        "y_utm_50s": 9893230.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.742867,
+          -0.92145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 9,
+        "row": 63,
+        "col": 240,
+        "lon": 116.704,
+        "lat": -0.91155,
+        "x_utm_50s": 464600.0,
+        "y_utm_50s": 9893770.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.704,
+          -0.91155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 10,
+        "row": 117,
+        "col": 114,
+        "lon": 116.6809,
+        "lat": -0.92145,
+        "x_utm_50s": 463340.0,
+        "y_utm_50s": 9893230.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6809,
+          -0.92145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 11,
+        "row": 472,
+        "col": 372,
+        "lon": 116.7282,
+        "lat": -0.986533,
+        "x_utm_50s": 465920.0,
+        "y_utm_50s": 9889680.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7282,
+          -0.986533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 12,
+        "row": 97,
+        "col": 490,
+        "lon": 116.749833,
+        "lat": -0.917783,
+        "x_utm_50s": 467100.0,
+        "y_utm_50s": 9893430.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.749833,
+          -0.917783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 13,
+        "row": 475,
+        "col": 100,
+        "lon": 116.678333,
+        "lat": -0.987083,
+        "x_utm_50s": 463200.0,
+        "y_utm_50s": 9889650.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.678333,
+          -0.987083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 14,
+        "row": 497,
+        "col": 216,
+        "lon": 116.6996,
+        "lat": -0.991117,
+        "x_utm_50s": 464360.0,
+        "y_utm_50s": 9889430.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6996,
+          -0.991117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 15,
+        "row": 110,
+        "col": 253,
+        "lon": 116.706383,
+        "lat": -0.920167,
+        "x_utm_50s": 464730.0,
+        "y_utm_50s": 9893300.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.706383,
+          -0.920167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 16,
+        "row": 118,
+        "col": 258,
+        "lon": 116.7073,
+        "lat": -0.921633,
+        "x_utm_50s": 464780.0,
+        "y_utm_50s": 9893220.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7073,
+          -0.921633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 17,
+        "row": 472,
+        "col": 304,
+        "lon": 116.715733,
+        "lat": -0.986533,
+        "x_utm_50s": 465240.0,
+        "y_utm_50s": 9889680.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715733,
+          -0.986533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 18,
+        "row": 541,
+        "col": 186,
+        "lon": 116.6941,
+        "lat": -0.999183,
+        "x_utm_50s": 464060.0,
+        "y_utm_50s": 9888990.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6941,
+          -0.999183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 19,
+        "row": 67,
+        "col": 293,
+        "lon": 116.713717,
+        "lat": -0.912283,
+        "x_utm_50s": 465130.0,
+        "y_utm_50s": 9893730.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.713717,
+          -0.912283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 20,
+        "row": 109,
+        "col": 195,
+        "lon": 116.69575,
+        "lat": -0.919983,
+        "x_utm_50s": 464150.0,
+        "y_utm_50s": 9893310.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.69575,
+          -0.919983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 21,
+        "row": 88,
+        "col": 187,
+        "lon": 116.694283,
+        "lat": -0.916133,
+        "x_utm_50s": 464070.0,
+        "y_utm_50s": 9893520.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.694283,
+          -0.916133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 22,
+        "row": 508,
+        "col": 244,
+        "lon": 116.704733,
+        "lat": -0.993133,
+        "x_utm_50s": 464640.0,
+        "y_utm_50s": 9889320.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.704733,
+          -0.993133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 23,
+        "row": 107,
+        "col": 254,
+        "lon": 116.706567,
+        "lat": -0.919617,
+        "x_utm_50s": 464740.0,
+        "y_utm_50s": 9893330.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.706567,
+          -0.919617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 24,
+        "row": 464,
+        "col": 430,
+        "lon": 116.738833,
+        "lat": -0.985067,
+        "x_utm_50s": 466500.0,
+        "y_utm_50s": 9889760.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.738833,
+          -0.985067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 25,
+        "row": 54,
+        "col": 342,
+        "lon": 116.7227,
+        "lat": -0.9099,
+        "x_utm_50s": 465620.0,
+        "y_utm_50s": 9893860.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7227,
+          -0.9099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 26,
+        "row": 543,
+        "col": 425,
+        "lon": 116.737917,
+        "lat": -0.99955,
+        "x_utm_50s": 466450.0,
+        "y_utm_50s": 9888970.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.737917,
+          -0.99955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 27,
+        "row": 577,
+        "col": 166,
+        "lon": 116.690433,
+        "lat": -1.005783,
+        "x_utm_50s": 463860.0,
+        "y_utm_50s": 9888630.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.690433,
+          -1.005783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 28,
+        "row": 53,
+        "col": 571,
+        "lon": 116.764683,
+        "lat": -0.909717,
+        "x_utm_50s": 467910.0,
+        "y_utm_50s": 9893870.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.764683,
+          -0.909717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 29,
+        "row": 555,
+        "col": 428,
+        "lon": 116.738467,
+        "lat": -1.00175,
+        "x_utm_50s": 466480.0,
+        "y_utm_50s": 9888850.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.738467,
+          -1.00175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 30,
+        "row": 66,
+        "col": 541,
+        "lon": 116.759183,
+        "lat": -0.9121,
+        "x_utm_50s": 467610.0,
+        "y_utm_50s": 9893740.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.759183,
+          -0.9121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 31,
+        "row": 83,
+        "col": 132,
+        "lon": 116.6842,
+        "lat": -0.915217,
+        "x_utm_50s": 463520.0,
+        "y_utm_50s": 9893570.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6842,
+          -0.915217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 32,
+        "row": 39,
+        "col": 452,
+        "lon": 116.742867,
+        "lat": -0.90715,
+        "x_utm_50s": 466720.0,
+        "y_utm_50s": 9894010.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.742867,
+          -0.90715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 33,
+        "row": 468,
+        "col": 410,
+        "lon": 116.735167,
+        "lat": -0.9858,
+        "x_utm_50s": 466300.0,
+        "y_utm_50s": 9889720.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.735167,
+          -0.9858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 34,
+        "row": 519,
+        "col": 31,
+        "lon": 116.665683,
+        "lat": -0.99515,
+        "x_utm_50s": 462510.0,
+        "y_utm_50s": 9889210.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.665683,
+          -0.99515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 35,
+        "row": 107,
+        "col": 569,
+        "lon": 116.764317,
+        "lat": -0.919617,
+        "x_utm_50s": 467890.0,
+        "y_utm_50s": 9893330.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.764317,
+          -0.919617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 36,
+        "row": 494,
+        "col": 134,
+        "lon": 116.684567,
+        "lat": -0.990567,
+        "x_utm_50s": 463540.0,
+        "y_utm_50s": 9889460.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.684567,
+          -0.990567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 37,
+        "row": 57,
+        "col": 484,
+        "lon": 116.748733,
+        "lat": -0.91045,
+        "x_utm_50s": 467040.0,
+        "y_utm_50s": 9893830.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.748733,
+          -0.91045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 38,
+        "row": 552,
+        "col": 532,
+        "lon": 116.757533,
+        "lat": -1.0012,
+        "x_utm_50s": 467520.0,
+        "y_utm_50s": 9888880.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.757533,
+          -1.0012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 39,
+        "row": 117,
+        "col": 325,
+        "lon": 116.719583,
+        "lat": -0.92145,
+        "x_utm_50s": 465450.0,
+        "y_utm_50s": 9893230.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.719583,
+          -0.92145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 40,
+        "row": 127,
+        "col": 176,
+        "lon": 116.692267,
+        "lat": -0.923283,
+        "x_utm_50s": 463960.0,
+        "y_utm_50s": 9893130.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.692267,
+          -0.923283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 41,
+        "row": 67,
+        "col": 572,
+        "lon": 116.764867,
+        "lat": -0.912283,
+        "x_utm_50s": 467920.0,
+        "y_utm_50s": 9893730.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.764867,
+          -0.912283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 42,
+        "row": 119,
+        "col": 351,
+        "lon": 116.72435,
+        "lat": -0.921817,
+        "x_utm_50s": 465710.0,
+        "y_utm_50s": 9893210.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72435,
+          -0.921817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 43,
+        "row": 82,
+        "col": 391,
+        "lon": 116.731683,
+        "lat": -0.915033,
+        "x_utm_50s": 466110.0,
+        "y_utm_50s": 9893580.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.731683,
+          -0.915033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 44,
+        "row": 566,
+        "col": 265,
+        "lon": 116.708583,
+        "lat": -1.003767,
+        "x_utm_50s": 464850.0,
+        "y_utm_50s": 9888740.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.708583,
+          -1.003767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 45,
+        "row": 27,
+        "col": 107,
+        "lon": 116.679617,
+        "lat": -0.90495,
+        "x_utm_50s": 463270.0,
+        "y_utm_50s": 9894130.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.679617,
+          -0.90495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 46,
+        "row": 113,
+        "col": 565,
+        "lon": 116.763583,
+        "lat": -0.920717,
+        "x_utm_50s": 467850.0,
+        "y_utm_50s": 9893270.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.763583,
+          -0.920717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 47,
+        "row": 118,
+        "col": 506,
+        "lon": 116.752767,
+        "lat": -0.921633,
+        "x_utm_50s": 467260.0,
+        "y_utm_50s": 9893220.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.752767,
+          -0.921633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 48,
+        "row": 481,
+        "col": 560,
+        "lon": 116.762667,
+        "lat": -0.988183,
+        "x_utm_50s": 467800.0,
+        "y_utm_50s": 9889590.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.762667,
+          -0.988183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 49,
+        "row": 537,
+        "col": 236,
+        "lon": 116.703267,
+        "lat": -0.99845,
+        "x_utm_50s": 464560.0,
+        "y_utm_50s": 9889030.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.703267,
+          -0.99845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 50,
+        "row": 138,
+        "col": 339,
+        "lon": 116.72215,
+        "lat": -0.9253,
+        "x_utm_50s": 465590.0,
+        "y_utm_50s": 9893020.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72215,
+          -0.9253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 51,
+        "row": 545,
+        "col": 468,
+        "lon": 116.7458,
+        "lat": -0.999917,
+        "x_utm_50s": 466880.0,
+        "y_utm_50s": 9888950.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7458,
+          -0.999917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 52,
+        "row": 526,
+        "col": 143,
+        "lon": 116.686217,
+        "lat": -0.996433,
+        "x_utm_50s": 463630.0,
+        "y_utm_50s": 9889140.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.686217,
+          -0.996433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 53,
+        "row": 51,
+        "col": 366,
+        "lon": 116.7271,
+        "lat": -0.90935,
+        "x_utm_50s": 465860.0,
+        "y_utm_50s": 9893890.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7271,
+          -0.90935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 54,
+        "row": 22,
+        "col": 245,
+        "lon": 116.704917,
+        "lat": -0.904033,
+        "x_utm_50s": 464650.0,
+        "y_utm_50s": 9894180.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.704917,
+          -0.904033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 55,
+        "row": 20,
+        "col": 254,
+        "lon": 116.706567,
+        "lat": -0.903667,
+        "x_utm_50s": 464740.0,
+        "y_utm_50s": 9894200.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.706567,
+          -0.903667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 56,
+        "row": 28,
+        "col": 358,
+        "lon": 116.725633,
+        "lat": -0.905133,
+        "x_utm_50s": 465780.0,
+        "y_utm_50s": 9894120.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.725633,
+          -0.905133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 57,
+        "row": 29,
+        "col": 305,
+        "lon": 116.715917,
+        "lat": -0.905317,
+        "x_utm_50s": 465250.0,
+        "y_utm_50s": 9894110.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715917,
+          -0.905317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 58,
+        "row": 105,
+        "col": 572,
+        "lon": 116.764867,
+        "lat": -0.91925,
+        "x_utm_50s": 467920.0,
+        "y_utm_50s": 9893350.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.764867,
+          -0.91925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 59,
+        "row": 552,
+        "col": 268,
+        "lon": 116.709133,
+        "lat": -1.0012,
+        "x_utm_50s": 464880.0,
+        "y_utm_50s": 9888880.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.709133,
+          -1.0012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 60,
+        "row": 520,
+        "col": 214,
+        "lon": 116.699233,
+        "lat": -0.995333,
+        "x_utm_50s": 464340.0,
+        "y_utm_50s": 9889200.0,
+        "true_class": 0,
+        "class_name": "Vegetasi / Hutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.699233,
+          -0.995333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 61,
+        "row": 234,
+        "col": 234,
+        "lon": 116.7029,
+        "lat": -0.9429,
+        "x_utm_50s": 464540.0,
+        "y_utm_50s": 9892060.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7029,
+          -0.9429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 62,
+        "row": 378,
+        "col": 320,
+        "lon": 116.718667,
+        "lat": -0.9693,
+        "x_utm_50s": 465400.0,
+        "y_utm_50s": 9890620.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.718667,
+          -0.9693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 63,
+        "row": 300,
+        "col": 318,
+        "lon": 116.7183,
+        "lat": -0.955,
+        "x_utm_50s": 465380.0,
+        "y_utm_50s": 9891400.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7183,
+          -0.955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 64,
+        "row": 315,
+        "col": 329,
+        "lon": 116.720317,
+        "lat": -0.95775,
+        "x_utm_50s": 465490.0,
+        "y_utm_50s": 9891250.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.720317,
+          -0.95775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 65,
+        "row": 223,
+        "col": 382,
+        "lon": 116.730033,
+        "lat": -0.940883,
+        "x_utm_50s": 466020.0,
+        "y_utm_50s": 9892170.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.730033,
+          -0.940883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 66,
+        "row": 377,
+        "col": 375,
+        "lon": 116.72875,
+        "lat": -0.969117,
+        "x_utm_50s": 465950.0,
+        "y_utm_50s": 9890630.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72875,
+          -0.969117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 67,
+        "row": 235,
+        "col": 225,
+        "lon": 116.70125,
+        "lat": -0.943083,
+        "x_utm_50s": 464450.0,
+        "y_utm_50s": 9892050.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.70125,
+          -0.943083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 68,
+        "row": 313,
+        "col": 296,
+        "lon": 116.714267,
+        "lat": -0.957383,
+        "x_utm_50s": 465160.0,
+        "y_utm_50s": 9891270.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.714267,
+          -0.957383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 69,
+        "row": 237,
+        "col": 273,
+        "lon": 116.71005,
+        "lat": -0.94345,
+        "x_utm_50s": 464930.0,
+        "y_utm_50s": 9892030.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.71005,
+          -0.94345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 70,
+        "row": 259,
+        "col": 258,
+        "lon": 116.7073,
+        "lat": -0.947483,
+        "x_utm_50s": 464780.0,
+        "y_utm_50s": 9891810.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7073,
+          -0.947483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 71,
+        "row": 347,
+        "col": 324,
+        "lon": 116.7194,
+        "lat": -0.963617,
+        "x_utm_50s": 465440.0,
+        "y_utm_50s": 9890930.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7194,
+          -0.963617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 72,
+        "row": 245,
+        "col": 318,
+        "lon": 116.7183,
+        "lat": -0.944917,
+        "x_utm_50s": 465380.0,
+        "y_utm_50s": 9891950.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7183,
+          -0.944917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 73,
+        "row": 256,
+        "col": 281,
+        "lon": 116.711517,
+        "lat": -0.946933,
+        "x_utm_50s": 465010.0,
+        "y_utm_50s": 9891840.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.711517,
+          -0.946933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 74,
+        "row": 328,
+        "col": 273,
+        "lon": 116.71005,
+        "lat": -0.960133,
+        "x_utm_50s": 464930.0,
+        "y_utm_50s": 9891120.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.71005,
+          -0.960133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 75,
+        "row": 229,
+        "col": 323,
+        "lon": 116.719217,
+        "lat": -0.941983,
+        "x_utm_50s": 465430.0,
+        "y_utm_50s": 9892110.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.719217,
+          -0.941983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 76,
+        "row": 350,
+        "col": 235,
+        "lon": 116.703083,
+        "lat": -0.964167,
+        "x_utm_50s": 464550.0,
+        "y_utm_50s": 9890900.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.703083,
+          -0.964167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 77,
+        "row": 222,
+        "col": 376,
+        "lon": 116.728933,
+        "lat": -0.9407,
+        "x_utm_50s": 465960.0,
+        "y_utm_50s": 9892180.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.728933,
+          -0.9407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 78,
+        "row": 348,
+        "col": 213,
+        "lon": 116.69905,
+        "lat": -0.9638,
+        "x_utm_50s": 464330.0,
+        "y_utm_50s": 9890920.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.69905,
+          -0.9638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 79,
+        "row": 233,
+        "col": 270,
+        "lon": 116.7095,
+        "lat": -0.942717,
+        "x_utm_50s": 464900.0,
+        "y_utm_50s": 9892070.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7095,
+          -0.942717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 80,
+        "row": 252,
+        "col": 314,
+        "lon": 116.717567,
+        "lat": -0.9462,
+        "x_utm_50s": 465340.0,
+        "y_utm_50s": 9891880.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.717567,
+          -0.9462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 81,
+        "row": 334,
+        "col": 333,
+        "lon": 116.72105,
+        "lat": -0.961233,
+        "x_utm_50s": 465530.0,
+        "y_utm_50s": 9891060.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72105,
+          -0.961233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 82,
+        "row": 264,
+        "col": 312,
+        "lon": 116.7172,
+        "lat": -0.9484,
+        "x_utm_50s": 465320.0,
+        "y_utm_50s": 9891760.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7172,
+          -0.9484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 83,
+        "row": 225,
+        "col": 252,
+        "lon": 116.7062,
+        "lat": -0.94125,
+        "x_utm_50s": 464720.0,
+        "y_utm_50s": 9892150.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7062,
+          -0.94125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 84,
+        "row": 307,
+        "col": 210,
+        "lon": 116.6985,
+        "lat": -0.956283,
+        "x_utm_50s": 464300.0,
+        "y_utm_50s": 9891330.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6985,
+          -0.956283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 85,
+        "row": 309,
+        "col": 277,
+        "lon": 116.710783,
+        "lat": -0.95665,
+        "x_utm_50s": 464970.0,
+        "y_utm_50s": 9891310.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.710783,
+          -0.95665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 86,
+        "row": 326,
+        "col": 283,
+        "lon": 116.711883,
+        "lat": -0.959767,
+        "x_utm_50s": 465030.0,
+        "y_utm_50s": 9891140.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.711883,
+          -0.959767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 87,
+        "row": 318,
+        "col": 388,
+        "lon": 116.731133,
+        "lat": -0.9583,
+        "x_utm_50s": 466080.0,
+        "y_utm_50s": 9891220.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.731133,
+          -0.9583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 88,
+        "row": 352,
+        "col": 379,
+        "lon": 116.729483,
+        "lat": -0.964533,
+        "x_utm_50s": 465990.0,
+        "y_utm_50s": 9890880.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.729483,
+          -0.964533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 89,
+        "row": 334,
+        "col": 249,
+        "lon": 116.70565,
+        "lat": -0.961233,
+        "x_utm_50s": 464690.0,
+        "y_utm_50s": 9891060.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.70565,
+          -0.961233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 90,
+        "row": 258,
+        "col": 285,
+        "lon": 116.71225,
+        "lat": -0.9473,
+        "x_utm_50s": 465050.0,
+        "y_utm_50s": 9891820.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.71225,
+          -0.9473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 91,
+        "row": 265,
+        "col": 224,
+        "lon": 116.701067,
+        "lat": -0.948583,
+        "x_utm_50s": 464440.0,
+        "y_utm_50s": 9891750.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.701067,
+          -0.948583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 92,
+        "row": 358,
+        "col": 348,
+        "lon": 116.7238,
+        "lat": -0.965633,
+        "x_utm_50s": 465680.0,
+        "y_utm_50s": 9890820.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7238,
+          -0.965633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 93,
+        "row": 225,
+        "col": 290,
+        "lon": 116.713167,
+        "lat": -0.94125,
+        "x_utm_50s": 465100.0,
+        "y_utm_50s": 9892150.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.713167,
+          -0.94125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 94,
+        "row": 224,
+        "col": 222,
+        "lon": 116.7007,
+        "lat": -0.941067,
+        "x_utm_50s": 464420.0,
+        "y_utm_50s": 9892160.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7007,
+          -0.941067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 95,
+        "row": 359,
+        "col": 332,
+        "lon": 116.720867,
+        "lat": -0.965817,
+        "x_utm_50s": 465520.0,
+        "y_utm_50s": 9890810.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.720867,
+          -0.965817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 96,
+        "row": 338,
+        "col": 345,
+        "lon": 116.72325,
+        "lat": -0.961967,
+        "x_utm_50s": 465650.0,
+        "y_utm_50s": 9891020.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72325,
+          -0.961967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 97,
+        "row": 250,
+        "col": 224,
+        "lon": 116.701067,
+        "lat": -0.945833,
+        "x_utm_50s": 464440.0,
+        "y_utm_50s": 9891900.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.701067,
+          -0.945833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 98,
+        "row": 340,
+        "col": 230,
+        "lon": 116.702167,
+        "lat": -0.962333,
+        "x_utm_50s": 464500.0,
+        "y_utm_50s": 9891000.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.702167,
+          -0.962333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 99,
+        "row": 257,
+        "col": 227,
+        "lon": 116.701617,
+        "lat": -0.947117,
+        "x_utm_50s": 464470.0,
+        "y_utm_50s": 9891830.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.701617,
+          -0.947117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 100,
+        "row": 362,
+        "col": 227,
+        "lon": 116.701617,
+        "lat": -0.966367,
+        "x_utm_50s": 464470.0,
+        "y_utm_50s": 9890780.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.701617,
+          -0.966367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 101,
+        "row": 382,
+        "col": 270,
+        "lon": 116.7095,
+        "lat": -0.970033,
+        "x_utm_50s": 464900.0,
+        "y_utm_50s": 9890580.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7095,
+          -0.970033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 102,
+        "row": 313,
+        "col": 240,
+        "lon": 116.704,
+        "lat": -0.957383,
+        "x_utm_50s": 464600.0,
+        "y_utm_50s": 9891270.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.704,
+          -0.957383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 103,
+        "row": 355,
+        "col": 273,
+        "lon": 116.71005,
+        "lat": -0.965083,
+        "x_utm_50s": 464930.0,
+        "y_utm_50s": 9890850.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.71005,
+          -0.965083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 104,
+        "row": 358,
+        "col": 362,
+        "lon": 116.726367,
+        "lat": -0.965633,
+        "x_utm_50s": 465820.0,
+        "y_utm_50s": 9890820.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.726367,
+          -0.965633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 105,
+        "row": 220,
+        "col": 368,
+        "lon": 116.727467,
+        "lat": -0.940333,
+        "x_utm_50s": 465880.0,
+        "y_utm_50s": 9892200.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.727467,
+          -0.940333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 106,
+        "row": 230,
+        "col": 317,
+        "lon": 116.718117,
+        "lat": -0.942167,
+        "x_utm_50s": 465370.0,
+        "y_utm_50s": 9892100.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.718117,
+          -0.942167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 107,
+        "row": 378,
+        "col": 359,
+        "lon": 116.725817,
+        "lat": -0.9693,
+        "x_utm_50s": 465790.0,
+        "y_utm_50s": 9890620.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.725817,
+          -0.9693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 108,
+        "row": 354,
+        "col": 343,
+        "lon": 116.722883,
+        "lat": -0.9649,
+        "x_utm_50s": 465630.0,
+        "y_utm_50s": 9890860.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.722883,
+          -0.9649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 109,
+        "row": 290,
+        "col": 276,
+        "lon": 116.7106,
+        "lat": -0.953167,
+        "x_utm_50s": 464960.0,
+        "y_utm_50s": 9891500.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7106,
+          -0.953167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 110,
+        "row": 262,
+        "col": 381,
+        "lon": 116.72985,
+        "lat": -0.948033,
+        "x_utm_50s": 466010.0,
+        "y_utm_50s": 9891780.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72985,
+          -0.948033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 111,
+        "row": 290,
+        "col": 271,
+        "lon": 116.709683,
+        "lat": -0.953167,
+        "x_utm_50s": 464910.0,
+        "y_utm_50s": 9891500.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.709683,
+          -0.953167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 112,
+        "row": 277,
+        "col": 311,
+        "lon": 116.717017,
+        "lat": -0.950783,
+        "x_utm_50s": 465310.0,
+        "y_utm_50s": 9891630.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.717017,
+          -0.950783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 113,
+        "row": 243,
+        "col": 381,
+        "lon": 116.72985,
+        "lat": -0.94455,
+        "x_utm_50s": 466010.0,
+        "y_utm_50s": 9891970.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72985,
+          -0.94455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 114,
+        "row": 375,
+        "col": 286,
+        "lon": 116.712433,
+        "lat": -0.96875,
+        "x_utm_50s": 465060.0,
+        "y_utm_50s": 9890650.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.712433,
+          -0.96875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 115,
+        "row": 327,
+        "col": 290,
+        "lon": 116.713167,
+        "lat": -0.95995,
+        "x_utm_50s": 465100.0,
+        "y_utm_50s": 9891130.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.713167,
+          -0.95995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 116,
+        "row": 228,
+        "col": 212,
+        "lon": 116.698867,
+        "lat": -0.9418,
+        "x_utm_50s": 464320.0,
+        "y_utm_50s": 9892120.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.698867,
+          -0.9418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 117,
+        "row": 327,
+        "col": 369,
+        "lon": 116.72765,
+        "lat": -0.95995,
+        "x_utm_50s": 465890.0,
+        "y_utm_50s": 9891130.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72765,
+          -0.95995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 118,
+        "row": 354,
+        "col": 235,
+        "lon": 116.703083,
+        "lat": -0.9649,
+        "x_utm_50s": 464550.0,
+        "y_utm_50s": 9890860.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.703083,
+          -0.9649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 119,
+        "row": 228,
+        "col": 347,
+        "lon": 116.723617,
+        "lat": -0.9418,
+        "x_utm_50s": 465670.0,
+        "y_utm_50s": 9892120.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.723617,
+          -0.9418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 120,
+        "row": 264,
+        "col": 339,
+        "lon": 116.72215,
+        "lat": -0.9484,
+        "x_utm_50s": 465590.0,
+        "y_utm_50s": 9891760.0,
+        "true_class": 1,
+        "class_name": "Lahan Terbuka (Bare Land)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72215,
+          -0.9484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 121,
+        "row": 288,
+        "col": 271,
+        "lon": 116.709683,
+        "lat": -0.9528,
+        "x_utm_50s": 464910.0,
+        "y_utm_50s": 9891520.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.709683,
+          -0.9528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 122,
+        "row": 299,
+        "col": 263,
+        "lon": 116.708217,
+        "lat": -0.954817,
+        "x_utm_50s": 464830.0,
+        "y_utm_50s": 9891410.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.708217,
+          -0.954817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 123,
+        "row": 286,
+        "col": 302,
+        "lon": 116.715367,
+        "lat": -0.952433,
+        "x_utm_50s": 465220.0,
+        "y_utm_50s": 9891540.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715367,
+          -0.952433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 124,
+        "row": 291,
+        "col": 275,
+        "lon": 116.710417,
+        "lat": -0.95335,
+        "x_utm_50s": 464950.0,
+        "y_utm_50s": 9891490.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.710417,
+          -0.95335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 125,
+        "row": 311,
+        "col": 324,
+        "lon": 116.7194,
+        "lat": -0.957017,
+        "x_utm_50s": 465440.0,
+        "y_utm_50s": 9891290.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7194,
+          -0.957017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 126,
+        "row": 345,
+        "col": 293,
+        "lon": 116.713717,
+        "lat": -0.96325,
+        "x_utm_50s": 465130.0,
+        "y_utm_50s": 9890950.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.713717,
+          -0.96325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 127,
+        "row": 333,
+        "col": 338,
+        "lon": 116.721967,
+        "lat": -0.96105,
+        "x_utm_50s": 465580.0,
+        "y_utm_50s": 9891070.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.721967,
+          -0.96105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 128,
+        "row": 322,
+        "col": 256,
+        "lon": 116.706933,
+        "lat": -0.959033,
+        "x_utm_50s": 464760.0,
+        "y_utm_50s": 9891180.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.706933,
+          -0.959033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 129,
+        "row": 340,
+        "col": 325,
+        "lon": 116.719583,
+        "lat": -0.962333,
+        "x_utm_50s": 465450.0,
+        "y_utm_50s": 9891000.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.719583,
+          -0.962333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 130,
+        "row": 293,
+        "col": 339,
+        "lon": 116.72215,
+        "lat": -0.953717,
+        "x_utm_50s": 465590.0,
+        "y_utm_50s": 9891470.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72215,
+          -0.953717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 131,
+        "row": 268,
+        "col": 272,
+        "lon": 116.709867,
+        "lat": -0.949133,
+        "x_utm_50s": 464920.0,
+        "y_utm_50s": 9891720.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.709867,
+          -0.949133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 132,
+        "row": 288,
+        "col": 269,
+        "lon": 116.709317,
+        "lat": -0.9528,
+        "x_utm_50s": 464890.0,
+        "y_utm_50s": 9891520.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.709317,
+          -0.9528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 133,
+        "row": 268,
+        "col": 325,
+        "lon": 116.719583,
+        "lat": -0.949133,
+        "x_utm_50s": 465450.0,
+        "y_utm_50s": 9891720.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.719583,
+          -0.949133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 134,
+        "row": 274,
+        "col": 289,
+        "lon": 116.712983,
+        "lat": -0.950233,
+        "x_utm_50s": 465090.0,
+        "y_utm_50s": 9891660.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.712983,
+          -0.950233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 135,
+        "row": 291,
+        "col": 332,
+        "lon": 116.720867,
+        "lat": -0.95335,
+        "x_utm_50s": 465520.0,
+        "y_utm_50s": 9891490.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.720867,
+          -0.95335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 136,
+        "row": 281,
+        "col": 298,
+        "lon": 116.714633,
+        "lat": -0.951517,
+        "x_utm_50s": 465180.0,
+        "y_utm_50s": 9891590.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.714633,
+          -0.951517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 137,
+        "row": 281,
+        "col": 342,
+        "lon": 116.7227,
+        "lat": -0.951517,
+        "x_utm_50s": 465620.0,
+        "y_utm_50s": 9891590.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7227,
+          -0.951517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 138,
+        "row": 336,
+        "col": 288,
+        "lon": 116.7128,
+        "lat": -0.9616,
+        "x_utm_50s": 465080.0,
+        "y_utm_50s": 9891040.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7128,
+          -0.9616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 139,
+        "row": 319,
+        "col": 317,
+        "lon": 116.718117,
+        "lat": -0.958483,
+        "x_utm_50s": 465370.0,
+        "y_utm_50s": 9891210.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.718117,
+          -0.958483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 140,
+        "row": 287,
+        "col": 261,
+        "lon": 116.70785,
+        "lat": -0.952617,
+        "x_utm_50s": 464810.0,
+        "y_utm_50s": 9891530.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.70785,
+          -0.952617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 141,
+        "row": 266,
+        "col": 336,
+        "lon": 116.7216,
+        "lat": -0.948767,
+        "x_utm_50s": 465560.0,
+        "y_utm_50s": 9891740.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7216,
+          -0.948767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 142,
+        "row": 309,
+        "col": 290,
+        "lon": 116.713167,
+        "lat": -0.95665,
+        "x_utm_50s": 465100.0,
+        "y_utm_50s": 9891310.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.713167,
+          -0.95665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 143,
+        "row": 260,
+        "col": 255,
+        "lon": 116.70675,
+        "lat": -0.947667,
+        "x_utm_50s": 464750.0,
+        "y_utm_50s": 9891800.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.70675,
+          -0.947667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 144,
+        "row": 297,
+        "col": 271,
+        "lon": 116.709683,
+        "lat": -0.95445,
+        "x_utm_50s": 464910.0,
+        "y_utm_50s": 9891430.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.709683,
+          -0.95445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 145,
+        "row": 336,
+        "col": 288,
+        "lon": 116.7128,
+        "lat": -0.9616,
+        "x_utm_50s": 465080.0,
+        "y_utm_50s": 9891040.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7128,
+          -0.9616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 146,
+        "row": 275,
+        "col": 311,
+        "lon": 116.717017,
+        "lat": -0.950417,
+        "x_utm_50s": 465310.0,
+        "y_utm_50s": 9891650.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.717017,
+          -0.950417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 147,
+        "row": 325,
+        "col": 345,
+        "lon": 116.72325,
+        "lat": -0.959583,
+        "x_utm_50s": 465650.0,
+        "y_utm_50s": 9891150.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72325,
+          -0.959583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 148,
+        "row": 309,
+        "col": 326,
+        "lon": 116.719767,
+        "lat": -0.95665,
+        "x_utm_50s": 465460.0,
+        "y_utm_50s": 9891310.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.719767,
+          -0.95665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 149,
+        "row": 256,
+        "col": 269,
+        "lon": 116.709317,
+        "lat": -0.946933,
+        "x_utm_50s": 464890.0,
+        "y_utm_50s": 9891840.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.709317,
+          -0.946933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 150,
+        "row": 264,
+        "col": 343,
+        "lon": 116.722883,
+        "lat": -0.9484,
+        "x_utm_50s": 465630.0,
+        "y_utm_50s": 9891760.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.722883,
+          -0.9484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 151,
+        "row": 274,
+        "col": 324,
+        "lon": 116.7194,
+        "lat": -0.950233,
+        "x_utm_50s": 465440.0,
+        "y_utm_50s": 9891660.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7194,
+          -0.950233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 152,
+        "row": 259,
+        "col": 302,
+        "lon": 116.715367,
+        "lat": -0.947483,
+        "x_utm_50s": 465220.0,
+        "y_utm_50s": 9891810.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715367,
+          -0.947483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 153,
+        "row": 329,
+        "col": 325,
+        "lon": 116.719583,
+        "lat": -0.960317,
+        "x_utm_50s": 465450.0,
+        "y_utm_50s": 9891110.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.719583,
+          -0.960317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 154,
+        "row": 273,
+        "col": 310,
+        "lon": 116.716833,
+        "lat": -0.95005,
+        "x_utm_50s": 465300.0,
+        "y_utm_50s": 9891670.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.716833,
+          -0.95005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 155,
+        "row": 271,
+        "col": 260,
+        "lon": 116.707667,
+        "lat": -0.949683,
+        "x_utm_50s": 464800.0,
+        "y_utm_50s": 9891690.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.707667,
+          -0.949683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 156,
+        "row": 294,
+        "col": 301,
+        "lon": 116.715183,
+        "lat": -0.9539,
+        "x_utm_50s": 465210.0,
+        "y_utm_50s": 9891460.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715183,
+          -0.9539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 157,
+        "row": 260,
+        "col": 300,
+        "lon": 116.715,
+        "lat": -0.947667,
+        "x_utm_50s": 465200.0,
+        "y_utm_50s": 9891800.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715,
+          -0.947667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 158,
+        "row": 281,
+        "col": 342,
+        "lon": 116.7227,
+        "lat": -0.951517,
+        "x_utm_50s": 465620.0,
+        "y_utm_50s": 9891590.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7227,
+          -0.951517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 159,
+        "row": 286,
+        "col": 340,
+        "lon": 116.722333,
+        "lat": -0.952433,
+        "x_utm_50s": 465600.0,
+        "y_utm_50s": 9891540.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.722333,
+          -0.952433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 160,
+        "row": 268,
+        "col": 300,
+        "lon": 116.715,
+        "lat": -0.949133,
+        "x_utm_50s": 465200.0,
+        "y_utm_50s": 9891720.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.715,
+          -0.949133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 161,
+        "row": 326,
+        "col": 307,
+        "lon": 116.716283,
+        "lat": -0.959767,
+        "x_utm_50s": 465270.0,
+        "y_utm_50s": 9891140.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.716283,
+          -0.959767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 162,
+        "row": 334,
+        "col": 274,
+        "lon": 116.710233,
+        "lat": -0.961233,
+        "x_utm_50s": 464940.0,
+        "y_utm_50s": 9891060.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.710233,
+          -0.961233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 163,
+        "row": 285,
+        "col": 275,
+        "lon": 116.710417,
+        "lat": -0.95225,
+        "x_utm_50s": 464950.0,
+        "y_utm_50s": 9891550.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.710417,
+          -0.95225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 164,
+        "row": 277,
+        "col": 307,
+        "lon": 116.716283,
+        "lat": -0.950783,
+        "x_utm_50s": 465270.0,
+        "y_utm_50s": 9891630.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.716283,
+          -0.950783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 165,
+        "row": 258,
+        "col": 277,
+        "lon": 116.710783,
+        "lat": -0.9473,
+        "x_utm_50s": 464970.0,
+        "y_utm_50s": 9891820.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.710783,
+          -0.9473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 166,
+        "row": 297,
+        "col": 307,
+        "lon": 116.716283,
+        "lat": -0.95445,
+        "x_utm_50s": 465270.0,
+        "y_utm_50s": 9891430.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.716283,
+          -0.95445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 167,
+        "row": 340,
+        "col": 286,
+        "lon": 116.712433,
+        "lat": -0.962333,
+        "x_utm_50s": 465060.0,
+        "y_utm_50s": 9891000.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.712433,
+          -0.962333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 168,
+        "row": 289,
+        "col": 275,
+        "lon": 116.710417,
+        "lat": -0.952983,
+        "x_utm_50s": 464950.0,
+        "y_utm_50s": 9891510.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.710417,
+          -0.952983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 169,
+        "row": 344,
+        "col": 268,
+        "lon": 116.709133,
+        "lat": -0.963067,
+        "x_utm_50s": 464880.0,
+        "y_utm_50s": 9890960.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.709133,
+          -0.963067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 170,
+        "row": 303,
+        "col": 259,
+        "lon": 116.707483,
+        "lat": -0.95555,
+        "x_utm_50s": 464790.0,
+        "y_utm_50s": 9891370.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.707483,
+          -0.95555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 171,
+        "row": 315,
+        "col": 283,
+        "lon": 116.711883,
+        "lat": -0.95775,
+        "x_utm_50s": 465030.0,
+        "y_utm_50s": 9891250.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.711883,
+          -0.95775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 172,
+        "row": 280,
+        "col": 313,
+        "lon": 116.717383,
+        "lat": -0.951333,
+        "x_utm_50s": 465330.0,
+        "y_utm_50s": 9891600.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.717383,
+          -0.951333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 173,
+        "row": 299,
+        "col": 294,
+        "lon": 116.7139,
+        "lat": -0.954817,
+        "x_utm_50s": 465140.0,
+        "y_utm_50s": 9891410.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7139,
+          -0.954817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 174,
+        "row": 284,
+        "col": 283,
+        "lon": 116.711883,
+        "lat": -0.952067,
+        "x_utm_50s": 465030.0,
+        "y_utm_50s": 9891560.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.711883,
+          -0.952067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 175,
+        "row": 258,
+        "col": 339,
+        "lon": 116.72215,
+        "lat": -0.9473,
+        "x_utm_50s": 465590.0,
+        "y_utm_50s": 9891820.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.72215,
+          -0.9473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 176,
+        "row": 279,
+        "col": 306,
+        "lon": 116.7161,
+        "lat": -0.95115,
+        "x_utm_50s": 465260.0,
+        "y_utm_50s": 9891610.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7161,
+          -0.95115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 177,
+        "row": 297,
+        "col": 290,
+        "lon": 116.713167,
+        "lat": -0.95445,
+        "x_utm_50s": 465100.0,
+        "y_utm_50s": 9891430.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.713167,
+          -0.95445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 178,
+        "row": 263,
+        "col": 290,
+        "lon": 116.713167,
+        "lat": -0.948217,
+        "x_utm_50s": 465100.0,
+        "y_utm_50s": 9891770.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.713167,
+          -0.948217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 179,
+        "row": 299,
+        "col": 337,
+        "lon": 116.721783,
+        "lat": -0.954817,
+        "x_utm_50s": 465570.0,
+        "y_utm_50s": 9891410.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.721783,
+          -0.954817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Point_ID": 180,
+        "row": 320,
+        "col": 306,
+        "lon": 116.7161,
+        "lat": -0.958667,
+        "x_utm_50s": 465260.0,
+        "y_utm_50s": 9891200.0,
+        "true_class": 2,
+        "class_name": "Lahan Terbangun (Built-Up)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7161,
+          -0.958667
+        ]
+      }
+    }
+  ]
+}
